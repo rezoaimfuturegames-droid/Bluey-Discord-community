@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet fellow Bluey fans, share theories and favourite moments, and join our friendly Bluey Discord community.">
+  <meta name="theme-color" content="#4a9ed8">
+  <title>Bluey Community — Come Join Us!</title>
+  <style>
+    :root {
+      --sky: #4a9ed8;
+      --deep: #176b9b;
+      --navy: #173c59;
+      --cream: #fffaf0;
+      --gold: #ffd166;
+      --coral: #ff8c70;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+      color: var(--navy);
+      background:
+        radial-gradient(circle at 8% 12%, rgba(255,209,102,.45) 0 7px, transparent 8px),
+        radial-gradient(circle at 91% 19%, rgba(255,140,112,.35) 0 9px, transparent 10px),
+        linear-gradient(180deg, #dff4ff 0%, #fffaf0 58%, #fff2d6 100%);
+      min-height: 100vh;
+    }
+    .wrap { width: min(1080px, calc(100% - 36px)); margin: auto; }
+    header { padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:900; letter-spacing:.2px; }
+    .paw { font-size: 30px; }
+    .tag { border: 1px solid rgba(23,60,89,.18); border-radius: 999px; padding: 8px 13px; font-size: 12px; font-weight: 800; background: rgba(255,255,255,.55); }
+    .hero { text-align:center; padding: clamp(52px, 9vw, 105px) 0 68px; position:relative; }
+    .eyebrow { display:inline-block; background:var(--gold); border-radius:999px; padding:9px 16px; font-size:12px; font-weight:900; letter-spacing:1.5px; text-transform:uppercase; transform:rotate(-2deg); }
+    h1 { font-size:clamp(48px, 9vw, 92px); line-height:.98; margin:24px 0 18px; color:var(--deep); letter-spacing:-4px; }
+    h1 span { color:var(--coral); }
+    .lead { max-width:650px; margin:0 auto; font-size:clamp(17px, 2.5vw, 21px); line-height:1.65; color:#36566d; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:13px; margin-top:30px; }
+    .btn { display:inline-flex; justify-content:center; align-items:center; gap:9px; text-decoration:none; padding:16px 25px; border-radius:16px; font-weight:900; font-size:15px; transition:transform .18s, box-shadow .18s; }
+    .btn:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(23,60,89,.15); }
+    .primary { background:var(--deep); color:white; box-shadow:0 6px 0 #105477; }
+    .secondary { background:white; color:var(--deep); border:2px solid rgba(23,107,155,.16); }
+    .sun { position:absolute; width:95px; height:95px; border-radius:50%; background:var(--gold); right:8%; top:35px; opacity:.85; z-index:-1; }
+    .cloud { position:absolute; left:5%; bottom:40px; font-size:54px; opacity:.7; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; padding:20px 0 75px; }
+    .card { background:rgba(255,255,255,.82); border:1px solid rgba(23,60,89,.08); border-radius:24px; padding:26px 23px; box-shadow:0 12px 35px rgba(23,60,89,.06); }
+    .card .emoji { font-size:34px; }
+    .card h2 { font-size:20px; margin:13px 0 8px; }
+    .card p { margin:0; color:#557084; line-height:1.6; font-size:15px; }
+    .join { background:var(--sky); color:white; border-radius:30px; padding:clamp(30px,6vw,58px); text-align:center; margin-bottom:55px; position:relative; overflow:hidden; }
+    .join:before,.join:after { content:""; position:absolute; border:2px solid rgba(255,255,255,.2); border-radius:50%; width:190px;height:190px; }
+    .join:before { top:-100px;left:-65px; } .join:after { bottom:-135px;right:-60px; }
+    .join h2 { font-size:clamp(30px,5vw,48px); margin:0 0 12px; }
+    .join p { margin:0 auto 24px; max-width:580px; line-height:1.6; color:#eefaff; }
+    .join .primary { background:var(--gold); color:var(--navy); box-shadow:0 6px 0 #d9a83d; }
+    footer { text-align:center; color:#678093; font-size:12px; line-height:1.6; padding:0 0 28px; }
+    @media (max-width:760px) { .cards { grid-template-columns:1fr; } header { align-items:flex-start; } .tag { max-width:145px; text-align:center; } .sun { right:0; width:60px;height:60px; } .cloud { left:0; font-size:38px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="paw">🐾</span><span>BLUEY COMMUNITY</span></div>
+      <div class="tag">A PLACE FOR FANS 💙</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="sun"></div>
+        <div class="cloud">☁️</div>
+        <div class="eyebrow">Hey, Bluey fans!</div>
+        <h1>Big fun.<br><span>Good friends.</span></h1>
+        <p class="lead">Looking for a place to share your love for Bluey? Meet fellow fans, chat about your favourite characters, swap theories and enjoy the community together!</p>
+        <div class="actions">
+          <a class="btn primary" href="https://discord.gg/wjFQCJJdHu" target="_blank" rel="noopener noreferrer">JOIN OUR DISCORD <span>→</span></a>
+          <a class="btn secondary" href="#about">DISCOVER THE COMMUNITY</a>
+        </div>
+      </section>
+
+      <section class="cards" id="about" aria-label="Community highlights">
+        <article class="card">
+          <div class="emoji">💬</div>
+          <h2>Chat with fans</h2>
+          <p>Talk about Bluey, Bingo, the Heeler family and the moments that make you smile.</p>
+        </article>
+        <article class="card">
+          <div class="emoji">💡</div>
+          <h2>Share your theories</h2>
+          <p>Discuss episodes, share ideas and see what other fans think.</p>
+        </article>
+        <article class="card">
+          <div class="emoji">🎉</div>
+          <h2>Join the fun</h2>
+          <p>Take part in community conversations, games and fan activities.</p>
+        </article>
+      </section>
+
+      <section class="join">
+        <h2>Your Bluey community is waiting!</h2>
+        <p>Come say hello, meet other fans and become part of the conversation. We’d love to have you there!</p>
+        <a class="btn primary" href="https://discord.gg/wjFQCJJdHu" target="_blank" rel="noopener noreferrer">JOIN THE SERVER 🐾</a>
+      </section>
+    </main>
+
+    <footer>
+      Made for Bluey fans, by fans.<br>
+      This is an independent fan community website and is not affiliated with or endorsed by the creators or rights holders of Bluey.
+    </footer>
+  </div>
+</body>
+</html>
